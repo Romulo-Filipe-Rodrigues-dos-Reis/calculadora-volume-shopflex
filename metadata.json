@@ -1,0 +1,5 @@
+{
+  "name": "Calculadora de Volume de Formas Geométricas",
+  "description": "Uma calculadora de volume para várias formas geométricas, incluindo prismas, cubos e esferas, que suporta conversão de unidades em tempo real e possui um design responsivo.",
+  "requestFramePermissions": []
+}
