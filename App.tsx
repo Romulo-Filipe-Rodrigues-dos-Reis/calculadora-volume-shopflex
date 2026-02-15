@@ -1,4 +1,5 @@
 import React, { useState, useMemo } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { LengthUnit, VolumeUnit, Shape } from './types';
 import { LENGTH_UNITS, VOLUME_UNITS, SHAPES } from './constants';
 import InputWithUnit from './components/InputWithUnit';
@@ -315,6 +316,7 @@ const App: React.FC = () => {
             </div>
         </div>
       </div>
+      <SpeedInsights />
     </div>
   );
 };
